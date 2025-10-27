@@ -1,0 +1,12 @@
+requests==2.31.0
+beautifulsoup4==4.12.2
+pandas>=2.3.3
+gspread==5.12.4
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+psycopg2-binary>=2.9.11
+sqlalchemy==2.0.23
+pytest==7.4.3
+pytest-cov==4.1.0
+lxml>=6.0.2

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data files
+products.csv
+*.csv
+
+# Credentials
+google-sheets-api.json
+*.json
+!google-sheets-api.json.example
+
+# OS
+.DS_Store
+Thumbs.db

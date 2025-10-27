@@ -1,0 +1,39 @@
+ETL Pipeline - Fashion Studio Data Scraping
+============================================
+
+TARGET: ADVANCED (4 pts) untuk semua kriteria
+
+KRITERIA 1: Modular Code ETL Pipeline (4 pts - Advanced)
+---------------------------------------------------------
+✅ Extract: utils/extract.py
+✅ Transform: utils/transform.py  
+✅ Load: utils/load.py
+✅ Main script: main.py
+✅ Requirements: requirements.txt
+✅ Error handling di setiap fungsi
+✅ Timestamp pada data ekstraksi
+
+KRITERIA 2: Repositori Data (4 pts - Advanced)
+-----------------------------------------------
+✅ Menyimpan ke CSV
+✅ Menyimpan ke Google Sheets
+✅ Menyimpan ke PostgreSQL
+
+KRITERIA 3: Unit Testing (4 pts - Advanced)
+--------------------------------------------
+✅ tests/test_extract.py
+✅ tests/test_transform.py
+✅ tests/test_load.py
+✅ Target coverage: 80-100%
+
+Cara Menjalankan:
+-----------------
+1. pip install -r requirements.txt
+2. python main.py
+3. pytest tests/ --cov=utils --cov-report=term-missing
+
+Struktur: submission-pemda/
+├── tests/          # Unit tests
+├── utils/          # ETL modules
+├── main.py         # Main script
+└── requirements.txt
