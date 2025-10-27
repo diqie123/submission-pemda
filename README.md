@@ -108,5 +108,5 @@ pytest tests/ --cov=utils --cov-report=term
 
 ## 📄 License
 
-Project untuk submission Dicoding - Data Engineering Learning Path
+Project untuk submission  - Data Engineering Learning Path
 
